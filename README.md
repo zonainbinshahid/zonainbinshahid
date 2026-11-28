@@ -4,7 +4,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7C3AED,100:FF6B35&height=220&section=header&text=Zonain%20bin%20Shahid&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agent%20Developer%20%7C%20Website%20Developer%20%7C%20Co-Founder%2C%20Nova%20Stack%20LTD&descAlignY=58&descSize=18)
 
-<img src="profile.jpg" width="220" alt="Zonain bin Shahid" />
+<img src="profile.svg" width="220" alt="Zonain bin Shahid" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=Agent+Developer+%F0%9F%A4%96;Website+Developer+%F0%9F%8C%90;Co-Founder+%40+Nova+Stack+LTD+%F0%9F%9A%80;Building+AI+Agents+%26+Automations+%E2%9A%A1;Vibe+Coding+%E2%9C%A8+Real+Products%2C+Real+Clients)](https://git.io/typing-svg)
 
