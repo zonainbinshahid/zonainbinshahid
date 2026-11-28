@@ -4,6 +4,8 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7C3AED,100:FF6B35&height=220&section=header&text=Zonain%20bin%20Shahid&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agent%20Developer%20%7C%20Website%20Developer%20%7C%20Co-Founder%2C%20Nova%20Stack%20LTD&descAlignY=58&descSize=18)
 
+<img src="profile.jpg" width="220" alt="Zonain bin Shahid" />
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=Agent+Developer+%F0%9F%A4%96;Website+Developer+%F0%9F%8C%90;Co-Founder+%40+Nova+Stack+LTD+%F0%9F%9A%80;Building+AI+Agents+%26+Automations+%E2%9A%A1;Vibe+Coding+%E2%9C%A8+Real+Products%2C+Real+Clients)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=zonainbinshahid&label=Profile%20views&color=00D4FF&style=flat)
@@ -11,6 +13,11 @@
 ![GitHub Stars](https://img.shields.io/github/stars/zonainbinshahid?style=flat&color=FF6B35)
 
 **Multan, Pakistan** • **BS Artificial Intelligence, NCBA&E Multan** • **National Student Council Member**
+
+> **Bio:** Agent Developer | Website Developer | Co-Founder, Nova Stack LTD | Alif Lam Meem Travels (Pvt.) Ltd. — I turn ideas into working websites, apps and AI automations.
+
+🏢 **Company:** Alif Lam Meem Travels (Pvt.) Ltd. • Nova Stack LTD
+🌐 **Website:** [novastackltd.com](https://www.novastackltd.com)
 
 [🌐 Nova Stack LTD](https://www.novastackltd.com) • [📸 Instagram](https://www.instagram.com/sardar_da_bacha) • [✉️ Email](mailto:zonainbinshahid@gmail.com)
 
@@ -22,7 +29,7 @@
 
 Hi, I'm **Zonain bin Shahid** — an **Agent Developer** and **Website Developer** from Multan, Pakistan.
 
-I build real products with vibe coding — websites, web apps, AI agents and automations that real businesses actually use. I'm the **Co-Founder of Nova Stack LTD**, a website development agency, and I study **BS Artificial Intelligence at NCBA&E Multan**, where I'm a member of the **National Student Council**.
+I build real products with vibe coding — websites, web apps, AI agents and automations that real businesses actually use. I'm the **Co-Founder of Nova Stack LTD**, a website development agency, and part of **Alif Lam Meem Travels (Pvt.) Ltd.** in Multan Cantt, and I study **BS Artificial Intelligence at NCBA&E Multan**, where I'm a member of the **National Student Council**.
 
 I don't just learn tech — I ship it. From e-commerce stores to hotel booking systems to AI calling agents, my work is live, working, and used by real customers.
 
@@ -42,6 +49,24 @@ I don't just learn tech — I ship it. From e-commerce stores to hotel booking s
 ---
 
 ## 🛠️ Skills
+
+<div align="center">
+
+![Skills](https://skillicons.dev/icons?i=html,css,php,mysql,wordpress,github,vscode&theme=dark)
+
+</div>
+
+| Skill | What I use it for |
+|---|---|
+| <img src="https://skillicons.dev/icons?i=html" width="32" alt="HTML" /> **HTML** | Website structure — pages, forms, landing pages |
+| <img src="https://skillicons.dev/icons?i=css" width="32" alt="CSS" /> **CSS** | Design, layout, colours, responsive mobile look |
+| <img src="https://skillicons.dev/icons?i=php" width="32" alt="PHP" /> **PHP** | Backend logic — SardarScent store, login, cart, admin |
+| <img src="https://skillicons.dev/icons?i=mysql" width="32" alt="MySQL" /> **MySQL** | Database — products, orders, hotel bookings |
+| 🤖 **AI Agents** | AI calling agents — greet, answer, book, follow up |
+| ⚡ **Automations** | n8n workflows — business tasks on auto-pilot |
+| <img src="https://skillicons.dev/icons?i=wordpress" width="32" alt="WordPress" /> **WordPress** | WordPress sites and revamps |
+| 🛒 **Shopify** | Shopify stores, COD checkout, order management |
+| ✨ **Vibe Coding** | Idea to working product — fast, with AI |
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -117,6 +142,10 @@ Travel agency in Multan Cantt — Umrah / Hajj packages, ticket booking, visa se
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zonainbinshahid&theme=tokyonight&hide_border=true)
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=zonainbinshahid&theme=tokyonight&no-frame=true&margin-w=6)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=zonainbinshahid&theme=tokyo-night&hide_border=true)
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zonainbinshahid&theme=tokyonight)
 
 </div>
 
